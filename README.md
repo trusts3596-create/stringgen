@@ -1,5 +1,7 @@
 # 更好的物品（stringgen）
 
+**简体中文** | [English](README_en.md)
+
 Minecraft **26.3** Fabric 模组，一把梭的小工具合集：刷线机、自动喂食、自动冶炼、磁铁、饰品栏、护符与主动道具，并对 Curios / 动态光源 / 原版附魔做了软兼容。
 
 ## 功能
@@ -49,3 +51,4 @@ Minecraft **26.3** Fabric 模组，一把梭的小工具合集：刷线机、自
 ## 说明
 - 服务端逻辑与数值以 `HANDOVER.md` 为准（含 26.3 API 坑与兼容记录）。
 - 贴图由 `tools/generate_textures.py`、`tools/generate_extra.py` 生成（Pillow）。
+- 投稿文案见 `MODRINTH.md`（中英双语）。
