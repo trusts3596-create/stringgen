@@ -39,6 +39,12 @@ public final class EnchantCompat {
 			return true;
 		}
 
+		String path = id.getPath();
+
+		if (path.endsWith("_bow") || path.endsWith("_crossbow") || path.endsWith("_trident")) {
+			return true;
+		}
+
 		return stack.has(DataComponents.EQUIPPABLE);
 	}
 }

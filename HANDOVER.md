@@ -278,6 +278,11 @@ cd /d <工程目录>
   换用“编码/解码夹 0-1”的 Codec，内存保留覆写值、文件始终合法。Tweakeroo 配置已改为
   `TweakToggles.tweakGammaOverride=true`、`Generic.gammaOverrideValue=16.0`。
   验收：开游戏直接满亮；改任意设置保存，日志无 `Error saving option 亮度`。
+- [x] Netherite Plus 联动注入（`compat/NetheritePlusCompat`）：SERVER_STARTING 反射写
+  `NetheritePlusMod.CONFIG.damage/durability`（弓 2.25 / 弩 3.375 / 三叉戟 1.15，
+  耐久 442/535/497/74/386/288/274），并同步 `config/netherite_plus/config.toml`
+  （首次备份 `.stringgen.bak`，重启后对新生成物品生效）。另给 `netherite_bow/crossbow/trident`
+  补 `ENCHANTABLE` 与 `#minecraft:enchantable/bow|crossbow|trident|durability` 标签。
 - [x] 光影：Iris 1.12.3 与 chunksfadein 3.0.29 的冲突点在 chunksfadein 的 `chunksfadein_iris.mixins.json`
       （`JcppProcessorMixin` handler 是旧签名，1.12.3 目标方法多了 `RealtimeSettings` 参数，
       改方法选择器无法修复已编译的 handler）。**最终方案：从 chunksfadein 的 `fabric.mod.json`

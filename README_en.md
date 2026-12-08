@@ -75,6 +75,7 @@ Gauntlet attributes apply from the **accessory bar, held in hand, or a Curios sl
   Curios slots emit dynamic light (client mixin, not loaded when absent).
 - **Advanced Netherite**: adds the missing vanilla enchantable tags and `ENCHANTABLE` component so its
   tools and armor work with enchanted books and the enchanting table.
+- **Netherite Plus**: injects recommended bow/crossbow/trident damage and durability into its `CONFIG` and syncs `config/netherite_plus/config.toml` (one-time `.stringgen.bak` backup; applies to newly created items after restart); also adds enchantability and enchantable tags for its ranged weapons.
 - **Enchanting Infuser**: fixes division-by-zero for single-enchantment sets, e.g. a compass.
 
 ## Extensions

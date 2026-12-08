@@ -105,6 +105,7 @@ public class StringGeneratorMod implements ModInitializer {
 
 		AutoFeedingHandler.register();
 		CuriosCompat.init();
+		com.muzidawang.stringgen.compat.NetheritePlusCompat.init();
 
 		// 物品组件在注册完成前无法构造 ItemStack，自检放到服务器启动阶段。
 		net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents.SERVER_STARTING.register(server -> {

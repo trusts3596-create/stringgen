@@ -72,6 +72,7 @@
   - 补上 `#curios:curio` 准入标签与 `curios:charm` 扩展标签。
 - **LambDynamicLights**：饰品栏与 Curios 槽里的火把、灯笼、萤石等发光物品产生动态光（客户端 Mixin，未安装时不加载）。
 - **Advanced Netherite**：补齐原版附魔标签与 `ENCHANTABLE` 组件，其工具/护甲可正常使用附魔书与附魔台。
+- **Netherite Plus（下界合金拓展）**：启动时把弓/弩/三叉戟的伤害与耐久推荐值注入其 `CONFIG`，并同步 `config/netherite_plus/config.toml`（首次备份 `.stringgen.bak`，重启后对新建物品生效）；远程武器补齐可附魔组件与附魔标签。
 - **附魔注入机**：修复单附魔集合的零除崩溃，指南针进注入机不再报错。
 
 ## 拓展

@@ -160,6 +160,18 @@
 		{
 			"id": "advancednetherite:netherite_diamond_boots",
 			"required": false
+		},
+		{
+			"id": "netherite_plus:netherite_bow",
+			"required": false
+		},
+		{
+			"id": "netherite_plus:netherite_crossbow",
+			"required": false
+		},
+		{
+			"id": "netherite_plus:netherite_trident",
+			"required": false
 		}
 	]
 }
