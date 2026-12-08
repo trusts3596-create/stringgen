@@ -1,0 +1,21 @@
+{
+	"replace": false,
+	"values": [
+		{
+			"id": "advancednetherite:netherite_iron_sword",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_sword",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_sword",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_sword",
+			"required": false
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"replace": false,
+	"values": [
+		"stringgen:test_speed_charm",
+		"stringgen:test_regen_charm",
+		"stringgen:night_vision_charm",
+		"stringgen:resistance_charm",
+		"stringgen:water_breathing_charm",
+		"stringgen:fire_resistance_charm",
+		"stringgen:jump_boost_charm",
+		"stringgen:haste_charm",
+		"stringgen:might_gauntlet",
+		"stringgen:bulwark_gauntlet",
+		{
+			"id": "#curios:curio",
+			"required": false
+		},
+		{
+			"id": "#curios:curios",
+			"required": false
+		}
+	]
+}

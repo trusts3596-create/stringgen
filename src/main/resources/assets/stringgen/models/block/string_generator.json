@@ -1,0 +1,12 @@
+{
+	"parent": "minecraft:block/cube",
+	"textures": {
+		"particle": "stringgen:block/string_generator_side",
+		"down": "stringgen:block/string_generator_top",
+		"up": "stringgen:block/string_generator_top",
+		"north": "stringgen:block/string_generator_front",
+		"south": "stringgen:block/string_generator_side",
+		"west": "stringgen:block/string_generator_side",
+		"east": "stringgen:block/string_generator_side"
+	}
+}

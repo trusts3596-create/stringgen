@@ -1,0 +1,10 @@
+{
+	"replace": false,
+	"values": [
+		"stringgen:auto_smelt",
+		"stringgen:auto_feeding",
+		"stringgen:roasting",
+		"stringgen:magnet",
+		"stringgen:safety"
+	]
+}

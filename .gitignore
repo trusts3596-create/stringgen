@@ -1,0 +1,11 @@
+build/
+.gradle/
+.scratch/
+run/
+dist/
+*.iml
+.idea/
+.vscode/
+*.log
+__pycache__/
+*.pyc

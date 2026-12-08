@@ -1,0 +1,165 @@
+{
+	"replace": false,
+	"values": [
+		{
+			"id": "advancednetherite:netherite_iron_sword",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_axe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_pickaxe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_shovel",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_hoe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_spear",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_helmet",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_chestplate",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_leggings",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_boots",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_sword",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_axe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_pickaxe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_shovel",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_hoe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_spear",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_helmet",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_chestplate",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_leggings",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_boots",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_sword",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_axe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_pickaxe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_shovel",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_hoe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_spear",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_helmet",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_chestplate",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_leggings",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_boots",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_sword",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_axe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_pickaxe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_shovel",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_hoe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_spear",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_helmet",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_chestplate",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_leggings",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_boots",
+			"required": false
+		}
+	]
+}

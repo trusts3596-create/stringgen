@@ -1,0 +1,11 @@
+{
+	"required": false,
+	"package": "com.muzidawang.stringgen.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"OptionInstanceGammaMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

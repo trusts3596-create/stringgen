@@ -1,0 +1,8 @@
+{
+	"order": 22,
+	"size": 2,
+	"icon": "curios:slot/empty_curio_slot",
+	"entities": [
+		"#curios:player_like"
+	]
+}

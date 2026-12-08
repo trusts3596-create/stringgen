@@ -1,0 +1,21 @@
+{
+	"replace": false,
+	"values": [
+		{
+			"id": "advancednetherite:netherite_iron_boots",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_boots",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_boots",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_boots",
+			"required": false
+		}
+	]
+}

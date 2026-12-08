@@ -1,0 +1,33 @@
+{
+	"replace": false,
+	"values": [
+		{
+			"id": "#c:torches",
+			"required": false
+		},
+		{
+			"id": "#c:lanterns",
+			"required": false
+		},
+		"minecraft:torch",
+		"minecraft:soul_torch",
+		"minecraft:redstone_torch",
+		"minecraft:copper_torch",
+		"minecraft:lantern",
+		"minecraft:soul_lantern",
+		"minecraft:copper_lantern",
+		"minecraft:jack_o_lantern",
+		"minecraft:sea_lantern",
+		"minecraft:glowstone",
+		"minecraft:shroomlight",
+		"minecraft:end_rod",
+		"minecraft:campfire",
+		"minecraft:soul_campfire",
+		"minecraft:glow_lichen",
+		"minecraft:ochre_froglight",
+		"minecraft:verdant_froglight",
+		"minecraft:pearlescent_froglight",
+		"minecraft:amethyst_cluster",
+		"minecraft:glow_berries"
+	]
+}

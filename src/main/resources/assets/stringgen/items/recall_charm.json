@@ -1,0 +1,6 @@
+{
+	"model": {
+		"type": "minecraft:model",
+		"model": "stringgen:item/recall_charm"
+	}
+}
