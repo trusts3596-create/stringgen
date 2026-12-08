@@ -1,0 +1,7 @@
+{
+	"variants": {
+		"": {
+			"model": "stringgen:block/string_generator"
+		}
+	}
+}

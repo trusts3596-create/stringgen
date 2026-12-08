@@ -1,0 +1,69 @@
+{
+	"replace": false,
+	"values": [
+		{
+			"id": "advancednetherite:netherite_iron_axe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_pickaxe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_shovel",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_iron_hoe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_axe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_pickaxe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_shovel",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_hoe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_axe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_pickaxe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_shovel",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_hoe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_axe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_pickaxe",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_shovel",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_hoe",
+			"required": false
+		}
+	]
+}

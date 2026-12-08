@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"G": "minecraft:gold_ingot",
+		"S": "minecraft:glistering_melon_slice"
+	},
+	"pattern": [
+		"GGG",
+		"GSG",
+		"GGG"
+	],
+	"result": {
+		"count": 1,
+		"id": "stringgen:healing_charm"
+	}
+}

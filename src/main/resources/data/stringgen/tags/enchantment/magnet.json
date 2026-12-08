@@ -1,0 +1,14 @@
+{
+	"replace": false,
+	"values": [
+		"stringgen:magnet",
+		{
+			"id": "enderitemod:void_floating",
+			"required": false
+		},
+		{
+			"id": "indestructible:indestructible",
+			"required": false
+		}
+	]
+}

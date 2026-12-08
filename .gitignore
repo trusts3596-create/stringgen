@@ -1,0 +1,9 @@
+build/
+.gradle/
+.scratch/
+run/
+dist/
+*.iml
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,12 @@
+{
+	"replace": false,
+	"values": [
+		"#stringgen:accessories",
+		"#stringgen:accessory_lights",
+		"minecraft:totem_of_undying",
+		"minecraft:compass",
+		"minecraft:recovery_compass",
+		"minecraft:clock",
+		"minecraft:spyglass"
+	]
+}

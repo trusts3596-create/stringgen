@@ -1,0 +1,6 @@
+{
+	"model": {
+		"type": "minecraft:model",
+		"model": "stringgen:item/fire_resistance_charm"
+	}
+}

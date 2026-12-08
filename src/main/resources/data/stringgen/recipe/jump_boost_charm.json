@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"G": "minecraft:gold_ingot",
+		"S": "minecraft:slime_ball"
+	},
+	"pattern": [
+		"GGG",
+		"GSG",
+		"GGG"
+	],
+	"result": {
+		"count": 1,
+		"id": "stringgen:jump_boost_charm"
+	}
+}

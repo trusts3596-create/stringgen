@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "stringgen",
+	"version": "${version}",
+	"name": "更好的物品",
+	"description": "刷线机、2 格饰品栏、实用附魔与跨模组兼容合集。",
+	"authors": [
+		"muzidawang"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.muzidawang.stringgen.StringGeneratorMod"
+		],
+		"client": [
+			"com.muzidawang.stringgen.client.StringGeneratorClient"
+		]
+	},
+	"mixins": [
+		"stringgen.mixins.json",
+		"stringgen-infuser.mixins.json",
+		{
+			"config": "stringgen-ldl.mixins.json",
+			"environment": "client"
+		},
+		{
+			"config": "stringgen-client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

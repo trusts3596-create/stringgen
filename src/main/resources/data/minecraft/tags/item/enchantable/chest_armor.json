@@ -1,0 +1,21 @@
+{
+	"replace": false,
+	"values": [
+		{
+			"id": "advancednetherite:netherite_iron_chestplate",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_gold_chestplate",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_emerald_chestplate",
+			"required": false
+		},
+		{
+			"id": "advancednetherite:netherite_diamond_chestplate",
+			"required": false
+		}
+	]
+}
