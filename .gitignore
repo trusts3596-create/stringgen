@@ -2,10 +2,12 @@ build/
 .gradle/
 .scratch/
 run/
-dist/
+dist/*
+!dist/stringgen-1.0.0+mc26.3.jar
 *.iml
 .idea/
 .vscode/
 *.log
+!docs/logs/*.log
 __pycache__/
 *.pyc

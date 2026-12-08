@@ -1,0 +1,18 @@
+# 冒烟日志（节选）— 2026-12-08
+# 环境：开发用专用服务端（gradle runServer），加载 stringgen + Curios 17.0.2 +
+#       Advanced Netherite 2.4.4 + Netherite Plus 3.0.4 + Ranged Weapon API 4.0.0
+# 说明：已剔除无关启动日志，仅保留兼容链路与启动结果。
+
+[main/INFO] (stringgen) 已为饰品写入 Curios 原生属性组件
+[main/INFO] (stringgen) 检测到 Curios：槽位读取已绑定，护符/磁铁/属性对 Curios 槽位生效
+[main/INFO] (stringgen) 检测到 Curios：物品标签兼容已生效，槽位读取桥接 已绑定
+[main/INFO] (stringgen) 更好的物品已加载
+[main/INFO] (Curios API) Curios API (Fabric) initialized
+[Server thread/INFO] (stringgen) Netherite Plus 联动：弓/弩/三叉戟伤害与耐久已注入推荐数值
+[Server thread/INFO] (stringgen) Curios 原生属性自检: 通过
+[Server thread/INFO] (Minecraft) Done (1.067s)! For help, type "help"
+[Server thread/INFO] (Curios API) Loaded 12 curio slots
+[Server thread/INFO] (Curios API) Loaded 2 curio entities
+
+# 构建
+BUILD SUCCESSFUL
