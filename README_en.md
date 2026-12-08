@@ -2,68 +2,127 @@
 
 [简体中文](README.md) | **English**
 
-A Minecraft **26.3** Fabric mod: a small all-in-one toolkit with a string farm, auto feeding,
-auto smelting, a magnet enchantment, an accessory bar, charms and active items — plus soft
-compatibility for Curios, dynamic lights and vanilla enchanting.
+![banner](docs/banner.jpg)
 
-## Features
+[![Minecraft](https://img.shields.io/badge/Minecraft-26.3-3fb950?style=flat-square)](https://minecraft.net)
+[![Loader](https://img.shields.io/badge/Loader-Fabric-5b8dee?style=flat-square)](https://fabricmc.net)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-brightgreen?style=flat-square)](https://github.com/trusts3596-create/stringgen/releases/tag/v1.0.0)
 
-### Machines and enchantments
-- **High-Speed String Generator**: a block reskinned from the vanilla crafting table. Produces
-  10 string every 20 ticks, stores them in 10 internal slots and pushes output into the container above.
-- **Auto Feeding** (helmet): eats food from your inventory while hunger is not full
-  (durability cost and harmful-effect blacklist are configurable in-game).
-- **Auto Smelting / Roasting** (pickaxe/shovel/axe/shears): block drops come out already smelted
-  and drop XP orbs; stacks with Fortune.
-- **Magnet** (vanilla compass only): pulls item drops within 5 blocks into your inventory
-  (works from equipment, the accessory bar and Curios slots).
-- **Void Floating**: drops are immune to fire, lava and cactus destruction.
-- **Safety**: reduces fall and collision damage while gliding by 12% per level.
+> A string farm, expandable accessory slots, practical enchantments and charms — with Curios and dynamic-light integration.
 
-### Accessory bar
-- 1–8 slots, adjustable at runtime (`/stringgen accessories <1-8>`); persists across death,
-  respawn and dimension changes.
-- Open with the “饰” button on the left of the inventory screen or the **G** key;
-  Shift-click moves items between inventories.
-- Admission: accessory tags / light tags / magnet compass; modded weapons and armor are excluded.
+---
 
-### Charms (passive, active while worn)
-Swiftness (+10% speed), Regeneration, Night Vision, Resistance II, Water Breathing,
-Fire Resistance, Jump Boost II, Haste II.
-Uniform golden-badge icons, crafted with 8 gold ingots + a center material.
+## Contents
+- [Items](#items)
+- [Integrations](#integrations)
+- [Extensions](#extensions)
+- [Fixes and adjustments](#fixes-and-adjustments)
+- [Commands](#commands)
+- [Building](#building)
+- [Docs](#docs)
 
-### Active items (mouse interaction)
-- **Healing Charm**: right-click to restore 4 hearts (30s CD)
-- **Purge Charm**: right-click to clear harmful effects (30s CD)
-- **Recall Charm**: right-click to teleport to world spawn (60s CD)
-- **Resonance Charm**: left-click to chain-mine 9 matching blocks (3s CD)
-- **Ember Charm / Frost Charm**: right-click to throw a small fireball / snowball
-- **Might Gauntlet +3 attack damage, Bulwark Gauntlet +4 armor** (accessory bar / held / Curios slot)
+---
 
-## Compatibility
-- **Curios (Fabric 17.x)**: accessories can be worn in Curios slots; charm effects, magnet,
-  light sources, vanilla equipment attributes and the Totem of Undying all work there.
-  Native `curios:attribute_modifiers` are written into the speed charm and gauntlets at startup;
-  `/stringgen curioembed|curioextract` force-places or retrieves any item in a Curios slot.
-- **LambDynamicLights**: torches, lanterns and other light sources in the accessory bar or
-  Curios slots emit dynamic light.
-- **Advanced Netherite**: adds the missing vanilla enchantable tags and `ENCHANTABLE` component,
-  so its tools and armor accept enchanted books and the enchanting table.
-- **Generic modded enchanting**: tools/weapons/armor without an `ENCHANTABLE` component are
-  treated as enchantable and allowed through `Enchantment#canEnchant`.
-- **Iris / chunksfadein**: drops the chunksfadein mixin config that conflicts with Iris 1.12.
-- **Tweakeroo fullbright**: gamma is clamped to 0–1 only when saving options; the in-memory
-  override value is kept and the save error is gone.
+## Items
+
+![items](docs/items.jpg)
+
+### Machine
+| Item | Description |
+|---|---|
+| High-Speed String Generator | Crafting-table reskin block; 10 string every 20 ticks, 10 internal slots, auto-output into the container above |
+
+### Passive charms
+| Charm | Effect |
+|---|---|
+| Swift Charm | +10% movement speed |
+| Regeneration Charm | Regeneration I |
+| Night Vision Charm | Night Vision |
+| Resistance Charm | Resistance II |
+| Water Breathing Charm | Water Breathing |
+| Fire Resistance Charm | Fire Resistance |
+| Jump Boost Charm | Jump Boost II |
+| Haste Charm | Haste II |
+
+Golden-badge icons; crafted with **8 gold ingots + one center material**.
+
+### Active items
+| Item | Input | Effect |
+|---|---|---|
+| Healing Charm | Right-click | Restore 4 hearts (30s CD) |
+| Purge Charm | Right-click | Clear harmful effects (30s CD) |
+| Recall Charm | Right-click | Teleport to world spawn (60s CD) |
+| Resonance Charm | Left-click | Chain-mine up to 9 matching blocks (3s CD) |
+| Ember Charm | Right-click throw | Small fireball |
+| Frost Charm | Right-click throw | Snowball |
+| Might Gauntlet | Passive | +3 attack damage |
+| Bulwark Gauntlet | Passive | +4 armor |
+
+Gauntlet attributes apply from the **accessory bar, held in hand, or a Curios slot**.
+
+---
+
+## Integrations
+
+- **Curios (Fabric 17.x)**
+  - Accessories can be worn in Curios slots (slots read via `getCurios()` → `getStacks()`);
+  - Charm effects, magnet, dynamic lights, vanilla equipment attributes and the **Totem of Undying**
+    all work from Curios slots;
+  - Native `curios:attribute_modifiers` are written into the speed charm and gauntlets at registration;
+  - `#curios:curio` and `curios:charm` tags are provided so items are accepted.
+- **LambDynamicLights**: torches, lanterns, glowstone and other light sources in the accessory bar or
+  Curios slots emit dynamic light (client mixin, not loaded when absent).
+- **Advanced Netherite**: adds the missing vanilla enchantable tags and `ENCHANTABLE` component so its
+  tools and armor work with enchanted books and the enchanting table.
+- **Enchanting Infuser**: fixes division-by-zero for single-enchantment sets, e.g. a compass.
+
+## Extensions
+
+- **Expandable accessory bar**: `/stringgen accessories <1-8>`, with overflow checks when shrinking.
+- **Extra Curios generic slot**: a size-2 generic slot type, adjustable with `/stringgen curioslots <0-8>`.
+- **Force-embed any item**: `/stringgen curioembed <slot> [index]` bypasses slot validation and
+  `/stringgen curioextract` retrieves it; `/stringgen curioattr <attribute> <amount> [slot]` writes
+  Curios attributes onto the held item.
+- **Datapack-friendly**: admission, light sources and food blacklist are all item tags.
+- **Generic modded enchanting**: gear without an `ENCHANTABLE` component is treated as enchantable
+  and allowed through `Enchantment#canEnchant`.
+
+## Fixes and adjustments
+
+| Problem | Fix |
+|---|---|
+| StackPlus 1000-stack firework entity serialization | Clamp stack count to 99 before saving (`FireworkRocketSaveMixin`) |
+| Enchanting Infuser division by zero | `@Redirect` guards a zero denominator (optional mixin) |
+| Iris 1.12 vs chunksfadein mixin conflict | Drops the conflicting chunksfadein Iris config |
+| Tweakeroo gamma override save error | Clamp gamma to 0–1 only when saving; keep the override in memory |
+| Accessory attributes lost after dimension change | Re-apply transient modifiers whenever a new `ServerPlayer` is detected |
+
+---
 
 ## Commands
-`/stringgen help` lists everything. View commands need no OP; changes require permission level 2.
+| Command | Description |
+|---|---|
+| `/stringgen help` | All commands |
+| `/stringgen accessories [1-8]` | View / set accessory slot count |
+| `/stringgen autofeed …` | Auto-feeding configuration |
+| `/stringgen curios` | Curios bridge status and read items |
+| `/stringgen curioslots [0-8]` | Curios generic slot count |
+| `/stringgen curioattr <attribute> <amount> [slot]` | Write Curios attributes to the held item |
+| `/stringgen curioembed <slot> [index]` / `curioextract` | Force-embed / retrieve Curios slot items |
+
+View commands need no OP; changes require permission level 2.
 
 ## Building
-- JDK 25, Gradle 9.8.2 (no wrapper in this repo; use a local Gradle or generate a wrapper)
+- JDK 25, Gradle 9.8.2 (no wrapper in this repo)
 - `gradle clean build` → `build/libs/stringgen-1.0.0.jar`
 - Depends on Fabric Loader 0.20.1 and Fabric API 0.167.0+26.3
 
-## Notes
-- Server-side logic and numbers are documented in `HANDOVER.md` (26.3 API pitfalls and compat notes).
-- Textures are generated by `tools/generate_textures.py` and `tools/generate_extra.py` (Pillow).
-- Store page copy: `MODRINTH.md` (bilingual).
+## Docs
+- [Changelog](CHANGELOG.md)
+- [Store copy (bilingual)](MODRINTH.md)
+- [Development and compatibility notes](HANDOVER.md)
+- [Texture generators](tools/)
+
+## License
+[MIT](LICENSE) © 2026 muzidawang
