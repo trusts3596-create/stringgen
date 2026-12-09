@@ -11,3 +11,7 @@ dist/*
 !docs/logs/*.log
 __pycache__/
 *.pyc
+stringgen_banner.png
+stringgen_items_sheet.png
+stringgen_items_sheet_16x9.jpg
+vibe_images/
