@@ -86,6 +86,7 @@ Gauntlet attributes apply from the **accessory bar, held in hand, or a Curios sl
   `/stringgen curioextract` retrieves it; `/stringgen curioattr <attribute> <amount> [slot]` writes
   Curios attributes onto the held item.
 - **Datapack-friendly**: admission, light sources and food blacklist are all item tags.
+- **Batched hopper transfer** (StackPlus 1000-stack friendly): `/stringgen hopper [1-1024]`, default 64 per move, for hoppers and hopper minecarts.
 - **Generic modded enchanting**: gear without an `ENCHANTABLE` component is treated as enchantable
   and allowed through `Enchantment#canEnchant`.
 

@@ -81,6 +81,7 @@
 - **Curios 通用槽位**：自带一个 `size 2` 的通用槽类型，可用 `/stringgen curioslots <0-8>` 实时调整。
 - **任意物品嵌入**：`/stringgen curioembed <槽位> [序号]` 绕过准入直接放进 Curios 槽，`/stringgen curioextract` 取回；`/stringgen curioattr <属性> <数值> [槽位]` 给手持物品写 Curios 属性。
 - **数据包可扩展**：饰品准入、光源、黑名单全部是标签（`#stringgen:accessories` 等），整合包可直接追加。
+- **漏斗批量搬运**（适配 StackPlus 1000 堆叠）：`/stringgen hopper [1-1024]`，默认 64 个/次；漏斗与漏斗矿车从容器抽取时按批搬运，而不是原版 1 个/8 tick。
 - **通用附魔兼容**：未声明 `ENCHANTABLE` 组件的模组工具/武器/护甲会被视为可附魔，并放行 `Enchantment#canEnchant`。
 
 ## 修改与调整

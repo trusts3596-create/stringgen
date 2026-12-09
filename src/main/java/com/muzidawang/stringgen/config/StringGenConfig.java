@@ -33,6 +33,7 @@ public final class StringGenConfig {
 	public int accessorySlots = 2;
 	public int feedingDurabilityCost = 1;
 	public boolean skipHarmfulEffects = true;
+	public int hopperTransferBatch = 64;
 	public List<String> autoFeedingBlacklist = new ArrayList<>();
 
 	private StringGenConfig() {
@@ -78,6 +79,7 @@ public final class StringGenConfig {
 	private void normalize() {
 		feedingDurabilityCost = Math.max(0, Math.min(10, feedingDurabilityCost));
 		accessorySlots = Math.max(1, Math.min(8, accessorySlots));
+		hopperTransferBatch = Math.max(1, Math.min(1024, hopperTransferBatch));
 
 		if (autoFeedingBlacklist == null) {
 			autoFeedingBlacklist = new ArrayList<>();

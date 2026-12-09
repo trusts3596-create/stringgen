@@ -41,6 +41,7 @@ public final class StringGenCommands {
 			/stringgen autofeed blacklist list - 查看额外黑名单
 			/stringgen autofeed blacklist add <物品ID> - 拉黑食物
 			/stringgen autofeed blacklist remove <物品ID> - 取消拉黑
+			/stringgen hopper [1-1024] - 查看/设置漏斗每次搬运数量（需 OP 设置）
 			/stringgen curios - 查看 Curios 桥接状态
 			/stringgen curioslots [0-8] - 查看/设置 Curios 通用槽位格数（需 OP 设置）
 			/stringgen curioattr <属性> <数值> [槽位] - 给手持物品写入 Curios 属性（需 OP）
@@ -272,6 +273,19 @@ public final class StringGenCommands {
 
 		com.muzidawang.stringgen.accessory.AccessoryStorage.giveOrDrop(player, found);
 		context.getSource().sendSuccess(() -> Component.literal("已取回 " + slot + " 第 " + (index + 1) + " 格"), true);
+		return 1;
+	}
+
+	private static int hopperBatch(CommandContext<CommandSourceStack> context) {
+		int count = StringGenConfig.get().hopperTransferBatch;
+		context.getSource().sendSuccess(() -> Component.literal("漏斗每次搬运数量: " + count), false);
+		return 1;
+	}
+
+	private static int setHopperBatch(CommandContext<CommandSourceStack> context, int count) {
+		StringGenConfig.get().hopperTransferBatch = count;
+		StringGenConfig.save();
+		context.getSource().sendSuccess(() -> Component.literal("漏斗每次搬运数量已设为 " + count), true);
 		return 1;
 	}
 

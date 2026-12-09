@@ -10,7 +10,8 @@
 		"LivingEntitySafetyMixin",
 		"PlayerAccessoryMixin",
 		"TotemCuriosMixin",
-		"EnchantmentCompatMixin"
+		"EnchantmentCompatMixin",
+		"HopperBatchMixin"
 	],
 	"client": [],
 	"injectors": {

@@ -278,6 +278,11 @@ cd /d <工程目录>
   换用“编码/解码夹 0-1”的 Codec，内存保留覆写值、文件始终合法。Tweakeroo 配置已改为
   `TweakToggles.tweakGammaOverride=true`、`Generic.gammaOverrideValue=16.0`。
   验收：开游戏直接满亮；改任意设置保存，日志无 `Error saving option 亮度`。
+- [x] 漏斗批量搬运（`mixin/HopperBatchMixin` + `hopperTransferBatch` 配置/指令）：
+  重写 `HopperBlockEntity.tryTakeInItemFromSlot` 整段逻辑，抽取 min(配置, 最大堆叠, 源数量)
+  个并按实际搬运量扣源（原版“部分装入时还原源数量”的写法直接放大 removeItem 会复制物品）。
+  漏斗矿车共用同一逻辑；默认 64 个/次，`/stringgen hopper [1-1024]` 可调。
+  推入侧（漏斗→容器）与投掷器本来就是整栈/按容量，不受 64 限制；发射器仍按原版每次 1 个。
 - [x] Netherite Plus 联动注入（`compat/NetheritePlusCompat`）：SERVER_STARTING 反射写
   `NetheritePlusMod.CONFIG.damage/durability`（弓 2.25 / 弩 3.375 / 三叉戟 1.15，
   耐久 442/535/497/74/386/288/274），并同步 `config/netherite_plus/config.toml`
